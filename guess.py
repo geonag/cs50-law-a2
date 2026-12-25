@@ -1,5 +1,5 @@
 # Import the Python random numbers module, so we can use it
-impor  t random
+import random
 
 # Generate a random number in the range of 1 to 10, assign to a variable called num
 num = random.randint(1, 10)
